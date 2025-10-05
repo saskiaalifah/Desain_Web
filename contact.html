@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Portfolio Mahasiswa</title>
+    <meta name="theme-color" content="#2d2d2d">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icons/pink.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/contact.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Contact Hero Section -->
+        <section class="contact-hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-label">Hubungi</span>
+                    <h1>SASKIA ALIFAH</h1>
+                    <p class="hero-subtitle">Mahasiswa Informatika Universitas Andalas</p>
+                    <p class="hero-description">Jangan ragu untuk menghubungi saya untuk diskusi, kolaborasi, atau pertanyaan seputar teknologi informasi. Saya selalu terbuka untuk berbagi pengalaman dan belajar hal baru.</p>
+                    <a href="#contact-form" class="cta-button">Kirim Pesan</a>
+                     <div class="social-links">
+                        <a href="https://www.instagram.com/saskiaalifahh" class="social-link" title="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
+                        <a href="https://www.linkedin.com/in/saskia-alifah-909b2831a/" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">💼</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="contact-card-3d">
+                        <div class="contact-icon-3d">📞</div>
+                        <div class="contact-info-3d">
+                            <h3>Let's Connect!</h3>
+                            <p>saskiaalifah2006@gmail.com</p>
+                            <p>+62 813-6438-2262</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <div class="contact-content">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Informasi Kontak</h2>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>saskiaalifah2006@gmail.com</p>
+                            <a href="mailto:saskiaalifah2006@gmail.com">Kirim Email</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h3>Telepon</h3>
+                            <p>+62 813-6438-2262</p>
+                            <a href="tel:+6281364382262">Hubungi Sekarang</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Alamat</h3>
+                            <p>Kos Bidan Ani, Depan Sendik Pasar Baru</p>
+                            <p>Kota Padang, Sumatra Barat</p>
+                            <p>Indonesia</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🏫</div>
+                        <div class="contact-details">
+                            <h3>Kampus</h3>
+                            <p>Universitas Andalas</p>
+                            <p>Fakultas Teknologi Informasi</p>
+                            <p>Departemen Informatika</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form" id="contact-form">
+                    <h2>Kirim Pesan</h2>
+                    <form id="contactForm" action="mailto:saskiaalifah2006@gmail.com" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap Anda" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="email@gmail.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="category">Kategori Pesan *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Pilih kategori pesan</option>
+                                <option value="pertanyaan">Pertanyaan</option>
+                                <option value="saran">Saran</option>
+                                <option value="masalah">Masalah</option>
+                                <option value="kerjasama">Kerjasama</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Pesan *</label>
+                            <textarea id="message" name="message" placeholder="Tuliskan pesan Anda di sini..." rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-group radio-group">
+                            <label>Apakah Anda ingin menerima balasan?</label>
+                            <div class="radio-options">
+                                <label class="radio-option">
+                                    <input type="radio" name="reply_preference" value="ya" checked>
+                                    <span class="radio-custom"></span>
+                                    Ya, saya ingin menerima balasan
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="reply_preference" value="tidak">
+                                    <span class="radio-custom"></span>
+                                    Tidak, saya tidak perlu balasan
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Social Media Section -->
+            <div class="social-media">
+                <h3>Ikuti Saya di Media Sosial</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/saskiaalifahh?igsh=bnF2dnQ3Y3phM3p5&utm_source=qr" class="social-link" title="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
+                    <a href="https://www.linkedin.com/in/saskia-alifah-909b2831a/" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">💼</a>
+                    <a href="https://github.com/saskiaalifah" class="social-link" title="GitHub" target="_blank" rel="noopener noreferrer">🐙</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Saskia Alifah.</p>
+    </footer>
+</body>
+</html>
